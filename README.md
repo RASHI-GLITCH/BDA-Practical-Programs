@@ -1,39 +1,62 @@
 # Big Data Analytics – Practical Programs
 
 ## About
-This repository contains practical programs completed as part of the Big Data Analytics course. It demonstrates data processing, database management, and big data technologies using different tools and platforms.
+This repository contains practical programs completed as part of the **Big Data Analytics (BDA)** course. It covers data classification, database migration, distributed data processing, NoSQL databases, data warehousing, and Apache Spark applications.
 
 ## Modules
 
-### Module 1 – Ubuntu
-- Python data analysis
-- Customer data processing
-- Review data handling
-- Transaction data handling
+### Module 1 – Data Classification and Database Migration
+- Data classification
+- Database migration
+- Data processing and analysis
+- Working with structured data
 
-### Module 2 – Google Colab
-- Practical programs using Python and Google Colab
+### Module 2 – MapReduce and HDFS
+- Introduction to Hadoop
+- Hadoop Distributed File System (HDFS)
+- HDFS commands and operations
+- MapReduce programming
+- Distributed data processing
 
-### Module 3 – MongoDB
-- MongoDB database connectivity and practical programs
+### Module 3 – MongoDB Case Studies
+- MongoDB database operations
+- Collection and document management
+- CRUD operations
+- MongoDB queries and aggregation
+- Practical case studies using MongoDB
 
-### Module 4 – Big Data Analytics
-- Practical programs and implementations
+### Module 4 – Hive, Pig and Data Warehousing
+- Introduction to Apache Hive
+- Hive Query Language (HQL)
+- Apache Pig and Pig Latin
+- Data warehousing concepts
+- Data analysis using Hive and Pig
 
-### Module 5 – Big Data Analytics
-- Practical programs and implementations
+### Module 5 – Apache Spark Applications
+- Introduction to Apache Spark
+- Spark architecture
+- RDD and DataFrame operations
+- Distributed data processing
+- Apache Spark applications
 
-## Technologies Used
+## Technologies and Tools Used
 - Python
 - Ubuntu Linux
 - Hadoop
-- MySQL
+- HDFS
+- MapReduce
 - MongoDB
+- Apache Hive
+- Apache Pig
+- Data Warehousing
+- Apache Spark
 - Google Colab
+- MySQL
 
 ## Purpose
-To gain practical knowledge of Big Data concepts, data storage, processing, and analysis.
+To gain hands-on experience with Big Data technologies and understand their practical applications in data classification, migration, distributed processing, database management, data warehousing, and large-scale data analytics.
 
 ---
 
-**Course:** Big Data Analytics
+**Subject:** Big Data Analytics  
+**Repository:** BDA-Practical-Programs
