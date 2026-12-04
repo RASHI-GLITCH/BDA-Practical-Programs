@@ -1,0 +1,29 @@
+
+[
+  {
+    "transaction_id": "T5001",
+    "customer_id": "C101",
+    "items": [{"product": "Laptop", "amount": 3798}],
+    "payment": {"mode": "UPI", "status": "SUCCESS"}
+  },
+  {
+    "transaction_id": "T5002",
+    "customer_id": "C102",
+    "items": [{"product": "Mobile", "amount": 3998}],
+    "payment": {"mode": "Credit Card", "status": "SUCCESS"}
+  },
+  {
+    "transaction_id": "T5003",
+    "customer_id": "C103",
+    "items": [{"product": "Headphones", "amount": 2499}],
+    "payment": {"mode": "Net Banking", "status": "SUCCESS"},
+    "coupon": "SAVE10"
+  },
+  {
+    "transaction_id": "T5004",
+    "customer_id": "C104",
+    "items": [{"product": "Smart Watch", "amount": 1999}],
+    "payment": {"mode": "UPI", "status": "FAILED"}
+  }
+]
+
